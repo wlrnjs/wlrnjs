@@ -125,11 +125,11 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   9 hrs 27 mins         ███████▓░░░░░░░░░░░░░░░░░   30.17 %
-Markdown     7 hrs 43 mins         ██████░░░░░░░░░░░░░░░░░░░   24.63 %
-HTML         3 hrs 45 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 %
-Other        3 hrs 12 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.23 %
-Python       2 hrs 29 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
+TypeScript   8 hrs 7 mins          ███████░░░░░░░░░░░░░░░░░░   28.49 %
+Markdown     7 hrs 37 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.72 %
+Other        3 hrs 12 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.24 %
+HTML         3 hrs 8 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.00 %
+Python       2 hrs 14 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 %
 ```
 
 <!--END_SECTION:waka-->
