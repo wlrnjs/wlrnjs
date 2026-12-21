@@ -81,40 +81,41 @@
 -->
 
 <!--START_SECTION:early-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C045%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C047%20hrs%205%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                16004 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-🌆 Daytime                43544 commits       ██████████░░░░░░░░░░░░░░░   39.18 % 
-🌃 Evening                25094 commits       ██████░░░░░░░░░░░░░░░░░░░   22.58 % 
-🌙 Night                  26498 commits       ██████░░░░░░░░░░░░░░░░░░░   23.84 % 
+🌞 Morning                16509 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+🌆 Daytime                47720 commits       ██████████░░░░░░░░░░░░░░░   38.21 % 
+🌃 Evening                29100 commits       ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
+🌙 Night                  31555 commits       ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 hrs 30 mins (99.57%)
+⏱ AI Coding Time: 40 hrs 17 mins (99.54%)
 
-✍️ 34,681 lines written by AI, 16 lines written by hand (99.95% AI-written)
+✍️ 22,295 lines written by AI, 16 lines written by hand (99.93% AI-written)
 
-🔤 60,057,690 Input Tokens, 9,290,274 Output Tokens
+🔤 55,923,410 Input Tokens, 8,279,455 Output Tokens
 
-💵 $804.94 Estimated AI Cost This Week
+💵 $725.82 Estimated AI Cost This Week
 
-🧠 205 AI Sessions, 1245 AI Prompts
+🧠 180 AI Sessions, 1112 AI Prompts
 
-Opus                     35,473 lines        █████████████████████████   100.00 % 
+Opus                     22,491 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📄 Detailed Prompter — average 1,470 characters per prompt
+🤖 AI-Driven — 99.93% of written lines came from AI
+📚 Verbose Prompter — average 1,526 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.05% of changed lines were hand-edited
+🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
 
 
