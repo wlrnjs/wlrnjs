@@ -86,36 +86,36 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                16509 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
-🌆 Daytime                47720 commits       ██████████░░░░░░░░░░░░░░░   38.21 % 
-🌃 Evening                29100 commits       ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
-🌙 Night                  31555 commits       ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
+🌞 Morning                16848 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+🌆 Daytime                48395 commits       ██████████░░░░░░░░░░░░░░░   38.32 % 
+🌃 Evening                29372 commits       ██████░░░░░░░░░░░░░░░░░░░   23.26 % 
+🌙 Night                  31681 commits       ██████░░░░░░░░░░░░░░░░░░░   25.08 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 hrs 17 mins (99.54%)
+⏱ AI Coding Time: 34 hrs 13 mins (99.61%)
 
-✍️ 22,295 lines written by AI, 16 lines written by hand (99.93% AI-written)
+✍️ 16,596 lines written by AI, 5 lines written by hand (99.97% AI-written)
 
-🔤 55,923,410 Input Tokens, 8,279,455 Output Tokens
+🔤 48,629,331 Input Tokens, 7,263,905 Output Tokens
 
-💵 $725.82 Estimated AI Cost This Week
+💵 $622.43 Estimated AI Cost This Week
 
-🧠 180 AI Sessions, 1112 AI Prompts
+🧠 146 AI Sessions, 952 AI Prompts
 
-Opus                     22,491 lines        █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     16,294 lines        █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.93% of written lines came from AI
-📚 Verbose Prompter — average 1,526 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.08% of changed lines were hand-edited
+🤖 AI-Driven — 99.97% of written lines came from AI
+📄 Detailed Prompter — average 1,481 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 
