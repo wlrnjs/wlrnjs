@@ -86,35 +86,35 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                20785 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-🌆 Daytime                56862 commits       ██████████░░░░░░░░░░░░░░░   38.72 % 
-🌃 Evening                33661 commits       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
-🌙 Night                  35555 commits       ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
+🌞 Morning                20117 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+🌆 Daytime                55776 commits       ██████████░░░░░░░░░░░░░░░   38.21 % 
+🌃 Evening                33741 commits       ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
+🌙 Night                  36331 commits       ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 13 mins (100.0%)
+⏱ AI Coding Time: 6 hrs 59 mins (100.0%)
 
-✍️ 4,172 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,365 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 16,199,229 Input Tokens, 1,671,976 Output Tokens
+🔤 9,511,633 Input Tokens, 1,074,591 Output Tokens
 
-💵 $203.14 Estimated AI Cost This Week
+💵 $119.70 Estimated AI Cost This Week
 
-🧠 105 AI Sessions, 410 AI Prompts
+🧠 36 AI Sessions, 212 AI Prompts
 
-Opus                     4,555 lines         █████████████████████████   100.00 % 
+Opus                     3,704 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,135 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📄 Detailed Prompter — average 1,212 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
